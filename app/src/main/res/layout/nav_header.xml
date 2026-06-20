@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="190dp"
+    android:background="#2C3E50"
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <ImageView
+        android:id="@+id/imgNavLogo"
+        android:layout_width="75dp"
+        android:layout_height="75dp"
+        android:src="@drawable/vediq_logo"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tvNavName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="VedIQ User"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvNavEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="user@vediq.com"
+        android:textColor="#BDC3C7"
+        android:textSize="14sp" />
+
+</LinearLayout>
